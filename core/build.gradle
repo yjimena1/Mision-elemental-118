@@ -1,0 +1,26 @@
+[compileJava, compileTestJava]*.options*.encoding = 'UTF-8'
+eclipse.project.name = appName + '-core'
+
+dependencies {
+  api "com.badlogicgames.gdx:gdx:$gdxVersion"
+//  api "org.apache.groovy:groovy-all:$groovyVersion"
+
+  if(enableGraalNative == 'true') {
+    implementation "io.github.berstanio:gdx-svmhelper-annotations:$graalHelperVersion"
+  }
+}
+
+jar {
+  duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+// Verificación automática de la lógica pura (química, misiones, progreso y conversión de gestos).
+// Ejecutar con:  gradlew :core:verificar
+tasks.register('verificar', JavaExec) {
+  group = 'verification'
+  description = 'Ejecuta AutoVerificacion (cálculos químicos, misiones, progreso, gestos).'
+  classpath = sourceSets.test.runtimeClasspath
+  mainClass = 'io.univalle.guardianes_demo.AutoVerificacion'
+  args = ["${rootProject.projectDir}/assets"]
+  systemProperty 'file.encoding', 'UTF-8'
+}

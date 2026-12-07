@@ -1,0 +1,119 @@
+#Z|simbolo|nombre|masa|masaEsNumeroMasico|grupo|periodo|categoria|estado|propiedades|aplicaciones
+1|H|Hidrógeno|1.008|0|1|1|NO_METAL|Gas|El elemento más ligero y abundante del universo; gas incoloro e inflamable.|Combustible de cohetes, celdas de combustible y fabricación de amoníaco.
+2|He|Helio|4.0026|0|18|1|GAS_NOBLE|Gas|Gas noble muy ligero e inerte; tiene el punto de ebullición más bajo conocido.|Globos, enfriamiento de imanes de resonancia magnética y mezclas para buceo.
+3|Li|Litio|6.94|0|1|2|ALCALINO|Sólido|El metal más ligero; blando y muy reactivo.|Baterías recargables de celulares y computadoras portátiles.
+4|Be|Berilio|9.0122|0|2|2|ALCALINOTERREO|Sólido|Metal ligero y rígido; su polvo es tóxico.|Aleaciones para aeronáutica y ventanas de rayos X.
+5|B|Boro|10.81|0|13|2|METALOIDE|Sólido|Metaloide duro; sus compuestos resisten el calor.|Vidrio de laboratorio (borosilicato), detergentes y fibras de refuerzo.
+6|C|Carbono|12.011|0|14|2|NO_METAL|Sólido|Base de la química orgánica; forma diamante, grafito y grafeno.|Combustibles, acero, lápices y herramientas de corte.
+7|N|Nitrógeno|14.007|0|15|2|NO_METAL|Gas|Gas incoloro que forma cerca del 78 % del aire; poco reactivo.|Fertilizantes, conservación de alimentos y nitrógeno líquido.
+8|O|Oxígeno|15.999|0|16|2|NO_METAL|Gas|Gas incoloro necesario para la respiración y la combustión.|Medicina, soldadura y fabricación de acero.
+9|F|Flúor|18.998|0|17|2|HALOGENO|Gas|El elemento más electronegativo; gas amarillo pálido muy reactivo.|Pastas dentales con flúor y fabricación del teflón.
+10|Ne|Neón|20.180|0|18|2|GAS_NOBLE|Gas|Gas noble incoloro e inerte.|Letreros luminosos de color rojo anaranjado.
+11|Na|Sodio|22.990|0|1|3|ALCALINO|Sólido|Metal blando y plateado que reacciona con violencia con el agua.|Sal de mesa (NaCl), jabones y lámparas de alumbrado.
+12|Mg|Magnesio|24.305|0|2|3|ALCALINOTERREO|Sólido|Metal ligero que arde con una luz blanca muy brillante.|Aleaciones ligeras y fuegos artificiales.
+13|Al|Aluminio|26.982|0|13|3|OTRO_METAL|Sólido|Metal ligero, buen conductor y resistente a la corrosión.|Latas, aviones, cables eléctricos y papel aluminio.
+14|Si|Silicio|28.085|0|14|3|METALOIDE|Sólido|Metaloide semiconductor, muy abundante en la corteza terrestre.|Chips, paneles solares y vidrio.
+15|P|Fósforo|30.974|0|15|3|NO_METAL|Sólido|No metal que existe en varias formas, como fósforo blanco y fósforo rojo.|Fertilizantes y fósforos de seguridad; forma parte del ADN y de los huesos.
+16|S|Azufre|32.06|0|16|3|NO_METAL|Sólido|No metal amarillo, sólido y quebradizo.|Ácido sulfúrico, vulcanización del caucho y pólvora.
+17|Cl|Cloro|35.45|0|17|3|HALOGENO|Gas|Gas verde amarillento, tóxico y muy reactivo.|Desinfección del agua y fabricación del plástico PVC.
+18|Ar|Argón|39.948|0|18|3|GAS_NOBLE|Gas|Gas noble inerte; el tercer gas más abundante del aire.|Atmósfera protectora para soldar y relleno de focos.
+19|K|Potasio|39.098|0|1|4|ALCALINO|Sólido|Metal blando, plateado y muy reactivo.|Fertilizantes; es esencial para nervios y músculos.
+20|Ca|Calcio|40.078|0|2|4|ALCALINOTERREO|Sólido|Metal alcalinotérreo; forma huesos, dientes y conchas.|Cemento, yeso y suplementos para los huesos.
+21|Sc|Escandio|44.956|0|3|4|TRANSICION|Sólido|Metal de transición ligero y plateado.|Aleaciones con aluminio para equipos deportivos.
+22|Ti|Titanio|47.867|0|4|4|TRANSICION|Sólido|Metal ligero, muy resistente y que no se corroe.|Prótesis, aviones y joyería.
+23|V|Vanadio|50.942|0|5|4|TRANSICION|Sólido|Metal duro de color gris azulado.|Aceros resistentes para herramientas y resortes.
+24|Cr|Cromo|51.996|0|6|4|TRANSICION|Sólido|Metal brillante, muy duro y resistente a la corrosión.|Acero inoxidable y cromado de piezas.
+25|Mn|Manganeso|54.938|0|7|4|TRANSICION|Sólido|Metal duro y quebradizo de color grisáceo.|Fabricación de acero y pilas.
+26|Fe|Hierro|55.845|0|8|4|TRANSICION|Sólido|Metal gris y magnético; abunda en el núcleo de la Tierra.|Acero para construcción y herramientas; está en la hemoglobina de la sangre.
+27|Co|Cobalto|58.933|0|9|4|TRANSICION|Sólido|Metal magnético de color plateado azulado.|Imanes, baterías y el pigmento azul cobalto.
+28|Ni|Níquel|58.693|0|10|4|TRANSICION|Sólido|Metal plateado resistente a la corrosión.|Monedas, acero inoxidable y baterías.
+29|Cu|Cobre|63.546|0|11|4|TRANSICION|Sólido|Metal rojizo, excelente conductor del calor y la electricidad.|Cables eléctricos, tuberías y monedas.
+30|Zn|Zinc|65.38|0|12|4|TRANSICION|Sólido|Metal azulado que protege al hierro de la oxidación.|Galvanizado, pilas y fabricación del latón.
+31|Ga|Galio|69.723|0|13|4|OTRO_METAL|Sólido|Metal que se funde a unos 30 °C, casi la temperatura de la mano.|Semiconductores y diodos LED.
+32|Ge|Germanio|72.630|0|14|4|METALOIDE|Sólido|Metaloide semiconductor de color gris.|Fibra óptica y electrónica.
+33|As|Arsénico|74.922|0|15|4|METALOIDE|Sólido|Metaloide gris y tóxico.|Semiconductores; sus usos como conservante están muy restringidos.
+34|Se|Selenio|78.971|0|16|4|NO_METAL|Sólido|No metal que conduce mejor la electricidad cuando recibe luz.|Celdas fotoeléctricas, vidrio y suplementos nutricionales.
+35|Br|Bromo|79.904|0|17|4|HALOGENO|Líquido|Único no metal líquido a temperatura ambiente; rojo oscuro y de olor fuerte.|Retardantes de fuego y síntesis de productos químicos.
+36|Kr|Criptón|83.798|0|18|4|GAS_NOBLE|Gas|Gas noble inerte.|Lámparas y flashes fotográficos.
+37|Rb|Rubidio|85.468|0|1|5|ALCALINO|Sólido|Metal blando, plateado y muy reactivo.|Investigación y relojes atómicos.
+38|Sr|Estroncio|87.62|0|2|5|ALCALINOTERREO|Sólido|Metal alcalinotérreo blando; sus sales dan color rojo a la llama.|Fuegos artificiales rojos.
+39|Y|Itrio|88.906|0|3|5|TRANSICION|Sólido|Metal de transición plateado.|Pantallas LED y láseres.
+40|Zr|Circonio|91.224|0|4|5|TRANSICION|Sólido|Metal resistente a la corrosión y al calor.|Revestimiento de combustible en reactores nucleares.
+41|Nb|Niobio|92.906|0|5|5|TRANSICION|Sólido|Metal de transición dúctil.|Aceros especiales e imanes superconductores.
+42|Mo|Molibdeno|95.95|0|6|5|TRANSICION|Sólido|Metal con punto de fusión muy alto.|Aceros resistentes al calor.
+43|Tc|Tecnecio|98|1|7|5|TRANSICION|Sólido|Primer elemento obtenido artificialmente; es radiactivo.|Diagnóstico médico con isótopos radiactivos.
+44|Ru|Rutenio|101.07|0|8|5|TRANSICION|Sólido|Metal duro de la familia del platino.|Contactos eléctricos y catalizadores.
+45|Rh|Rodio|102.91|0|9|5|TRANSICION|Sólido|Metal muy raro, brillante y resistente.|Convertidores catalíticos de automóviles.
+46|Pd|Paladio|106.42|0|10|5|TRANSICION|Sólido|Metal plateado capaz de absorber mucho hidrógeno.|Convertidores catalíticos y joyería.
+47|Ag|Plata|107.87|0|11|5|TRANSICION|Sólido|Metal con la mayor conductividad eléctrica entre todos.|Joyería, espejos y contactos eléctricos.
+48|Cd|Cadmio|112.41|0|12|5|TRANSICION|Sólido|Metal blando y tóxico.|Algunas baterías recargables antiguas (uso muy limitado).
+49|In|Indio|114.82|0|13|5|OTRO_METAL|Sólido|Metal muy blando y plateado.|Pantallas táctiles y LCD.
+50|Sn|Estaño|118.71|0|14|5|OTRO_METAL|Sólido|Metal blando que resiste la corrosión.|Latas de conserva y soldaduras.
+51|Sb|Antimonio|121.76|0|15|5|METALOIDE|Sólido|Metaloide plateado y quebradizo.|Retardantes de llama y aleaciones.
+52|Te|Telurio|127.60|0|16|5|METALOIDE|Sólido|Metaloide quebradizo y semiconductor.|Algunos paneles solares y aleaciones.
+53|I|Yodo|126.90|0|17|5|HALOGENO|Sólido|Sólido violeta oscuro que se transforma en vapor al calentarlo.|Desinfectante (tintura de yodo) y sal yodada.
+54|Xe|Xenón|131.29|0|18|5|GAS_NOBLE|Gas|Gas noble denso e inerte.|Lámparas de alta intensidad y propulsión de satélites.
+55|Cs|Cesio|132.91|0|1|6|ALCALINO|Sólido|Metal blando, dorado y muy reactivo.|Relojes atómicos.
+56|Ba|Bario|137.33|0|2|6|ALCALINOTERREO|Sólido|Metal alcalinotérreo; sus sales dan llama verde.|Contraste para radiografías del sistema digestivo y fuegos artificiales verdes.
+57|La|Lantano|138.91|0|0|6|LANTANIDO|Sólido|Metal plateado y maleable de las llamadas tierras raras.|Lentes de cámara y baterías de autos híbridos.
+58|Ce|Cerio|140.12|0|0|6|LANTANIDO|Sólido|El lantánido más abundante.|Catalizadores de autos y piedras de encendedor.
+59|Pr|Praseodimio|140.91|0|0|6|LANTANIDO|Sólido|Lantánido plateado, sus sales son verdosas.|Imanes y vidrios de color amarillo.
+60|Nd|Neodimio|144.24|0|0|6|LANTANIDO|Sólido|Lantánido que forma imanes muy potentes.|Imanes de auriculares y turbinas eólicas.
+61|Pm|Prometio|145|1|0|6|LANTANIDO|Sólido|Lantánido radiactivo, muy escaso en la naturaleza.|Pinturas luminosas y baterías nucleares pequeñas.
+62|Sm|Samario|150.36|0|0|6|LANTANIDO|Sólido|Lantánido plateado.|Imanes de samario-cobalto.
+63|Eu|Europio|151.96|0|0|6|LANTANIDO|Sólido|Lantánido muy reactivo.|Pantallas y tintas fluorescentes de seguridad.
+64|Gd|Gadolinio|157.25|0|0|6|LANTANIDO|Sólido|Lantánido magnético.|Agente de contraste en resonancia magnética.
+65|Tb|Terbio|158.93|0|0|6|LANTANIDO|Sólido|Lantánido plateado.|Pantallas y luces fosforescentes verdes.
+66|Dy|Disprosio|162.50|0|0|6|LANTANIDO|Sólido|Lantánido de fuerte magnetismo.|Imanes que resisten altas temperaturas.
+67|Ho|Holmio|164.93|0|0|6|LANTANIDO|Sólido|Lantánido con fuerte magnetismo.|Láseres médicos.
+68|Er|Erbio|167.26|0|0|6|LANTANIDO|Sólido|Lantánido plateado.|Fibra óptica y láseres.
+69|Tm|Tulio|168.93|0|0|6|LANTANIDO|Sólido|Lantánido poco abundante.|Equipos portátiles de rayos X.
+70|Yb|Iterbio|173.05|0|0|6|LANTANIDO|Sólido|Lantánido blando.|Relojes atómicos y láseres.
+71|Lu|Lutecio|174.97|0|0|6|LANTANIDO|Sólido|El lantánido más denso y duro.|Tomografía por emisión de positrones.
+72|Hf|Hafnio|178.49|0|4|6|TRANSICION|Sólido|Metal de transición que absorbe neutrones.|Barras de control de reactores y circuitos integrados.
+73|Ta|Tántalo|180.95|0|5|6|TRANSICION|Sólido|Metal muy resistente a la corrosión.|Condensadores de celulares e implantes médicos.
+74|W|Wolframio|183.84|0|6|6|TRANSICION|Sólido|Metal con el punto de fusión más alto, cerca de 3 400 °C.|Filamentos de focos y herramientas de corte.
+75|Re|Renio|186.21|0|7|6|TRANSICION|Sólido|Metal denso con punto de fusión muy alto.|Motores de aviones.
+76|Os|Osmio|190.23|0|8|6|TRANSICION|Sólido|El elemento natural más denso.|Puntas de plumas fuente e instrumentos de precisión.
+77|Ir|Iridio|192.22|0|9|6|TRANSICION|Sólido|Metal muy denso y resistente a la corrosión.|Bujías y crisoles de laboratorio.
+78|Pt|Platino|195.08|0|10|6|TRANSICION|Sólido|Metal precioso, resistente y poco reactivo.|Joyería, catalizadores y medicamentos.
+79|Au|Oro|196.97|0|11|6|TRANSICION|Sólido|Metal amarillo, blando, muy poco reactivo y buen conductor.|Joyería, electrónica y reservas monetarias.
+80|Hg|Mercurio|200.59|0|12|6|TRANSICION|Líquido|Único metal líquido a temperatura ambiente; es tóxico.|Termómetros antiguos y lámparas fluorescentes.
+81|Tl|Talio|204.38|0|13|6|OTRO_METAL|Sólido|Metal blando y muy tóxico.|Detectores infrarrojos (uso limitado).
+82|Pb|Plomo|207.2|0|14|6|OTRO_METAL|Sólido|Metal denso, blando y tóxico.|Baterías de autos y blindaje contra radiación.
+83|Bi|Bismuto|208.98|0|15|6|OTRO_METAL|Sólido|Metal frágil de brillo rosado; poco tóxico.|Medicamentos para el estómago y cosméticos.
+84|Po|Polonio|209|1|16|6|OTRO_METAL|Sólido|Metal radiactivo muy raro.|Eliminadores de electricidad estática e investigación.
+85|At|Astato|210|1|17|6|HALOGENO|Desconocido|Halógeno radiactivo; el elemento natural más escaso.|Investigación en terapias contra el cáncer.
+86|Rn|Radón|222|1|18|6|GAS_NOBLE|Gas|Gas noble radiactivo e incoloro.|Se mide en viviendas por el riesgo que implica para la salud.
+87|Fr|Francio|223|1|1|7|ALCALINO|Desconocido|Metal alcalino radiactivo y muy inestable.|Solo investigación científica.
+88|Ra|Radio|226|1|2|7|ALCALINOTERREO|Sólido|Metal alcalinotérreo radiactivo.|Antiguas pinturas luminosas; hoy, medicina nuclear e investigación.
+89|Ac|Actinio|227|1|0|7|ACTINIDO|Sólido|Metal radiactivo plateado.|Investigación en medicina nuclear.
+90|Th|Torio|232.04|0|0|7|ACTINIDO|Sólido|Metal radiactivo débil, abundante en la corteza terrestre.|Mantos de lámparas de gas y combustible nuclear experimental.
+91|Pa|Protactinio|231.04|0|0|7|ACTINIDO|Sólido|Metal radiactivo muy raro.|Investigación científica.
+92|U|Uranio|238.03|0|0|7|ACTINIDO|Sólido|Metal denso y radiactivo.|Combustible de centrales nucleares.
+93|Np|Neptunio|237|1|0|7|ACTINIDO|Sólido|Primer elemento transuránico; es sintético.|Investigación nuclear.
+94|Pu|Plutonio|244|1|0|7|ACTINIDO|Sólido|Metal radiactivo sintético.|Combustible nuclear y fuente de energía de sondas espaciales.
+95|Am|Americio|243|1|0|7|ACTINIDO|Sólido|Metal radiactivo sintético.|Detectores de humo.
+96|Cm|Curio|247|1|0|7|ACTINIDO|Sólido|Metal radiactivo sintético.|Fuentes de energía de sondas espaciales y análisis de rocas.
+97|Bk|Berkelio|247|1|0|7|ACTINIDO|Sólido|Metal radiactivo sintético.|Síntesis de elementos más pesados.
+98|Cf|Californio|251|1|0|7|ACTINIDO|Sólido|Metal radiactivo sintético que emite neutrones.|Arranque de reactores y detección de metales y petróleo.
+99|Es|Einstenio|252|1|0|7|ACTINIDO|Desconocido|Elemento radiactivo sintético; se obtiene en cantidades diminutas.|Solo investigación científica.
+100|Fm|Fermio|257|1|0|7|ACTINIDO|Desconocido|Elemento radiactivo sintético.|Solo investigación científica.
+101|Md|Mendelevio|258|1|0|7|ACTINIDO|Desconocido|Elemento radiactivo sintético.|Solo investigación científica.
+102|No|Nobelio|259|1|0|7|ACTINIDO|Desconocido|Elemento radiactivo sintético.|Solo investigación científica.
+103|Lr|Lawrencio|262|1|0|7|ACTINIDO|Desconocido|Elemento radiactivo sintético, el último actínido.|Solo investigación científica.
+104|Rf|Rutherfordio|267|1|4|7|TRANSICION|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+105|Db|Dubnio|268|1|5|7|TRANSICION|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+106|Sg|Seaborgio|269|1|6|7|TRANSICION|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+107|Bh|Bohrio|270|1|7|7|TRANSICION|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+108|Hs|Hasio|277|1|8|7|TRANSICION|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+109|Mt|Meitnerio|278|1|9|7|TRANSICION|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+110|Ds|Darmstatio|281|1|10|7|TRANSICION|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+111|Rg|Roentgenio|282|1|11|7|TRANSICION|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+112|Cn|Copernicio|285|1|12|7|TRANSICION|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+113|Nh|Nihonio|286|1|13|7|OTRO_METAL|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+114|Fl|Flerovio|289|1|14|7|OTRO_METAL|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+115|Mc|Moscovio|289|1|15|7|OTRO_METAL|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+116|Lv|Livermorio|293|1|16|7|OTRO_METAL|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+117|Ts|Teneso|293|1|17|7|HALOGENO|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.
+118|Og|Oganesón|294|1|18|7|GAS_NOBLE|Desconocido|Elemento superpesado sintético, muy inestable; se produce átomo a átomo en aceleradores de partículas.|Sin aplicaciones prácticas; se estudia en investigación de física nuclear.

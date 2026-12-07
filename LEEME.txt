@@ -1,0 +1,83 @@
+MISIÓN ELEMENTAL 118: APRENDER JUGANDO
+======================================
+Videojuego educativo de Química (secundaria) en Java + LibGDX para Android Studio.
+
+1. ABRIR EN ANDROID STUDIO
+   - File > Open > seleccionar la carpeta MISION_ELEMENTAL_118 (la que contiene settings.gradle).
+   - Necesitas JDK 17 o superior (el JDK incluido en Android Studio sirve) y el Android SDK Platform 36
+     (SDK Manager > Android 16 / API 36). Android Studio crea local.properties con la ruta del SDK.
+   - Espera a que termine "Gradle Sync". Gradle descargará la versión 8.13 por sí mismo (gradle-wrapper.properties).
+
+2. GENERAR EL APK DE DEPURACIÓN
+   - Terminal (Windows):  gradlew.bat :android:assembleDebug
+   - Terminal (Mac/Linux): ./gradlew :android:assembleDebug
+   - Ruta exacta del APK:  android/build/outputs/apk/debug/android-debug.apk
+   - Para instalarlo: conecta un teléfono con depuración USB y ejecuta  gradlew :android:installDebug
+     o copia el APK al teléfono y ábrelo (permite "instalar apps desconocidas").
+
+3. OTROS COMANDOS
+   - Jugar en PC (sin cámara):       gradlew :lwjgl3:run
+   - Probar cálculos y lógica pura:  gradlew :core:verificar   (química, misiones, progreso, gestos)
+   - Compilar solo la lógica:        gradlew :core:build
+
+4. VERSIONES (y por qué)
+   - LibGDX 1.14.2, compileSdk/targetSdk 36, minSdk 23, Java 17.
+   - Android Gradle Plugin 8.13.0 + Gradle 8.13. El ZIP original traía Gradle 9.6.1 con AGP 8.9.3, que no
+     coinciden: AGP 8.9.x pide Gradle 8.11.1 o superior y no está pensado para Gradle 9.
+   - CameraX 1.4.2 (camera-core, camera-camera2, camera-lifecycle: siempre la misma versión).
+   - ML Kit Pose Detection com.google.mlkit:pose-detection:18.0.0-beta5.
+   - androidx.lifecycle:lifecycle-runtime:2.8.7 (LifecycleRegistry para dar un LifecycleOwner a CameraX).
+   - Se eliminó gradle/gradle-daemon-jvm.properties (obligaba a descargar un JDK concreto para el daemon).
+   - org.gradle.jvmargs sube de 1 GB a 2 GB de memoria para compilar con ML Kit.
+
+5. ESTRUCTURA
+   core/ (Java puro + LibGDX; NO importa Android, CameraX ni ML Kit)
+     Main.java                  Juego, recursos compartidos, transiciones, ciclo de vida
+     chemistry/                 Elemento, CatalogoElementos, ConfiguracionElectronica, Atomo, CalculadoraAtomica
+     periodic/                  LayoutTabla (posiciones), ClasificadorPeriodico (grupos, períodos, familias)
+     missions/                  FlujoMision (5 etapas), contenidos de los Mundos 1 a 4, preguntas, estrellas, RetoDominio
+     progress/                  ProgresoJugador (Preferences de LibGDX), Insignia
+     input/                     GestureInput (interfaz), ConvertidorPostura (Java puro), ControlManos, PuntoCorporal
+     screens/                   Menú, Mundos, Misión (base), Mundos 1 a 4, Tabla, Ficha, Laboratorio, Progreso, Configuración
+     ui/ entities/ animations/ audio/ scenes/   Botones, teclado numérico propio, partículas, zorro, Robi, átomo, sonido
+   android/
+     AndroidLauncher.java       Conecta cámara opcional; libera la cámara al pausar/cerrar
+     camera/CameraManager.java, PoseDetectionManager.java, AndroidGestureInput.java
+     lifecycle/CicloVidaActividad.java
+   assets/  characters, buttons, blocks, backgrounds, fonts (con tildes y ñ), data/elementos.csv, sounds, music
+
+6. CÓMO SE JUEGA
+   - JUGAR continúa en el siguiente mundo pendiente. MUNDOS muestra los 4 mundos (cada mundo se abre al completar el anterior).
+   - Mundo 1: el zorro camina y salta; el Oro está en una vitrina y se recupera con el BRAZO MECÁNICO (botones o manos frente a la cámara).
+     Teclado en PC: A/D o flechas, ESPACIO para saltar; brazo: J/L (izquierda/derecha), I/K (subir/bajar).
+   - Mundo 2: arrastra protones y neutrones al núcleo y electrones a las órbitas para armar Fe-56; pulsa VERIFICAR.
+   - Mundo 3 (Exploración periódica): arrastra 8 elementos a su familia (o toca la tarjeta y luego la familia). Los errores explican la familia elegida.
+     Resolución: grupos, períodos, nº de elementos por período/grupo y electrones de valencia.
+   - Mundo 4 (Fábrica de elementos): 5 pedidos (cable, globo, foco, chip, viga). Elige el elemento cuyas propiedades encajan;
+     si fallas, se muestran las aplicaciones reales del elemento elegido. Resolución: neutrones y masa aproximada de fórmulas (O₂, H₂O).
+   - Cada misión: Introducción, Experimentación, Resolución (teclado numérico del juego), Explicación (varias páginas) y Evaluación.
+   - TABLA PERIÓDICA: 118 elementos. "?" = bloqueado; se descubre eligiendo su símbolo; se domina respondiendo 3 preguntas (★).
+   - LABORATORIO: deslizadores de protones, neutrones y electrones con resultados al instante.
+   - CONFIGURACIÓN: volumen de música y efectos, cámara opcional (con prueba en vivo) y reinicio de progreso.
+
+7. CONTROL CORPORAL (OPCIONAL)
+   - Actívalo en CONFIGURACIÓN > "CONTROL POR CÁMARA". Solo se usa en el brazo mecánico del Mundo 1.
+   - Manos arriba / abajo: sube / baja la garra. Manos a la izquierda / derecha: mueve el carro. Manos a la altura del pecho: se mantiene.
+   - Usa solo hombros, codos y muñecas. El video no se muestra, no se guarda y no sale del dispositivo.
+   - Si no hay cámara o se deniega el permiso, el juego funciona igual con los botones táctiles.
+   - Los umbrales están en core/.../input/ConvertidorPostura.java (constantes ARRIBA_ENTRA, LATERAL_ENTRA, etc.) por si hay que calibrarlos.
+
+8. FUENTES CONSULTADAS
+   - AGP / compatibilidad: https://developer.android.com/build/releases/gradle-plugin
+   - ML Kit Pose Detection (Android): https://developers.google.com/ml-kit/vision/pose-detection/android
+   - CameraX: https://developer.android.com/jetpack/androidx/releases/camera
+   - Masas atómicas: IUPAC/CIAAW https://iupac.qmul.ac.uk/AtWt/ y https://ciaaw.org/abridged-atomic-weights.htm ; NIST Periodic Table.
+   NOTA: en elementos radiactivos la masa es el número másico del isótopo más estable y varía según la fuente
+   (sobre todo con Z ≥ 104). Un docente debería revisar assets/data/elementos.csv antes de publicar.
+   En el Mundo 4 la respuesta correcta de cada pedido se valida contra el texto de aplicaciones del CSV (AutoVerificacion lo comprueba).
+   Las configuraciones electrónicas se calculan con la regla de Madelung más las excepciones experimentales conocidas;
+   para Z ≥ 104 son predicciones.
+
+9. LICENCIAS DE RECURSOS NUEVOS
+   - Fuente DejaVu Sans Bold (assets/fonts/LICENCIA-DejaVu.txt). Sonidos y música: sintetizados para este proyecto.
+   - Los sprites del zorro y los botones/bloques provienen del proyecto original adjunto.
